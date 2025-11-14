@@ -25,12 +25,15 @@ const ENDPOINT_CONFIGS = [
   {
     path: './endpoints/onboarding/',
   },
+  {
+    path: './endpoints/payment/',
+  },
 ];
 
 function logEndpointMetaData(endpointConfigs) {
   const endpointData = [];
   const storageDirName = './endpoint-data';
-  const EXEMPTED_ENDPOINTS_REGEX = /onboarding/;
+  const EXEMPTED_ENDPOINTS_REGEX = /onboarding|payment/;
 
   endpointConfigs.forEach((endpointConfig) => {
     const { path: basePath, options } = endpointConfig;
